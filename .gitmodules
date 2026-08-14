@@ -8,9 +8,6 @@
 [submodule "Rsfar"]
 	path = Rsfar
 	url = https://github.com/haghbinh/rsfar
-[submodule "combinIT"]
-	path = combinIT
-	url = https://github.com/haghbinh/combinit
 [submodule "ftaproxim"]
 	path = ftaproxim
 	url = https://github.com/cran/ftaproxim
